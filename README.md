@@ -63,6 +63,7 @@ I enjoy exploring how engineering concepts can be transformed into practical sol
 
 - GitHub: @dessyifaniii https://github.com/dessyifaniii
 - LinkedIn: https://www.linkedin.com/in/annisadessyifani777/
+- Email: dessyifani@gmail.com
 
 ---
 
