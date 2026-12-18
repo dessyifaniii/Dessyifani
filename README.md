@@ -2,7 +2,7 @@
 
 ### Electrical Engineering Student | Engineering Enthusiast
 
-I'm an Electrical Engineering student at Institut Teknologi Sepuluh Nopember (ITS), Indonesia, with hands-on experience in developing engineering projects involving embedded systems, automation, control systems, and data processing.
+I'm an Electrical Automation Engineering student at Institut Teknologi Sepuluh Nopember (ITS), Indonesia, with hands-on experience in developing engineering projects involving embedded systems, automation, control systems, and data processing.
 
 I enjoy exploring how engineering concepts can be transformed into practical solutions through hardware integration, programming, and system development.
 
@@ -11,16 +11,14 @@ I enjoy exploring how engineering concepts can be transformed into practical sol
 ### 🔍 About Me
 
 - 🎓 Undergraduate Electrical Engineering Student at ITS.
-- ⚙️ Interested in embedded systems, automation, and intelligent technologies.
+- ⚙️ Interested in embedded systems, automation, and smart technologies.
 - 💻 Experienced in microcontroller programming, sensor integration, and control system development.
-- 📊 Interested in data analysis, machine learning, and engineering research.
 - 🚀 Always eager to learn, collaborate, and develop innovative solutions.
 
 ### 🛠️ Technical Skills
 
 **Programming & Development**
 - Python
-- C/C++
 - MATLAB
 
 **Engineering & Hardware**
@@ -32,17 +30,19 @@ I enjoy exploring how engineering concepts can be transformed into practical sol
 
 **Tools & Software**
 - MATLAB/Simulink
-- PyTorch
+- FUSION
 - CoppeliaSim
 - Autodesk Inventor
 - Git & GitHub
+- Sketch Up
 
 ### 📂 Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| IoT-Based Monitoring System | Environmental monitoring and automatic control | ESP32, SHT41, PID |
-| Product Label Identification | CNN architecture comparison for image classification | Python, PyTorch, YOLO |
+| DC Motor H-Bridge Circuit | Electrical, Circuit Design and Wiring | Motor DC, Transistor, Dioda |
+| Symmetrical Power Supply | Electrical, Circuit Design and Wiring | Dioda, Potentiometer, Avometer |
+| IoT Box Maggot Monitoring | Environmental monitoring and automatic control | ESP32, SHT41, PID |
 | DC Motor Control | PID-based motor speed control | Arduino, Encoder, L298N |
 | Mobile Robot Simulation | Mobile robot navigation and manipulation | Python, CoppeliaSim |
 | Solar Charging Station | Solar-powered charging system development | Solar PV, Battery, Arduino |
@@ -54,7 +54,6 @@ I enjoy exploring how engineering concepts can be transformed into practical sol
 ### 🌱 Currently Exploring
 
 - Intelligent Control Systems
-- Machine Learning & Computer Vision
 - Embedded Systems Development
 - Engineering System Optimization
 
@@ -63,7 +62,7 @@ I enjoy exploring how engineering concepts can be transformed into practical sol
 ### 📫 Connect With Me
 
 - GitHub: [@dessyifaniii](https://github.com/dessyifaniii)
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/annisadessyifani777/)
 
 ---
 
