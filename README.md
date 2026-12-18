@@ -1,6 +1,6 @@
 # Hi, I'm Annisa Dessyifani! 👋
 
-### Electrical Engineering Student | Engineering Enthusiast
+### Electrical Automation Engineering Student | Engineering Enthusiast
 
 I'm an Electrical Automation Engineering student at Institut Teknologi Sepuluh Nopember (ITS), Indonesia, with hands-on experience in developing engineering projects involving embedded systems, automation, control systems, and data processing.
 
@@ -61,8 +61,8 @@ I enjoy exploring how engineering concepts can be transformed into practical sol
 
 ### 📫 Connect With Me
 
-- GitHub: [@dessyifaniii](https://github.com/dessyifaniii)
-- LinkedIn: [https://www.linkedin.com/in/annisadessyifani777/)
+- GitHub: @dessyifaniii https://github.com/dessyifaniii
+- LinkedIn: https://www.linkedin.com/in/annisadessyifani777/
 
 ---
 
